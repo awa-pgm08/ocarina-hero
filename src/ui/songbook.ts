@@ -91,6 +91,9 @@ group('Pokémon', ['Games'], 'pokeball', [
   ['catalogue-pokemon-rby-cerulean-city', 'Cerulean City', { titleJa: 'ハナダシティ', version: 'Red / Blue / Yellow', aliases: ['Fuchsia City', 'Junichi Masuda'] }],
   ['catalogue-pokemon-dp-lake', 'Lake', { titleJa: '湖', version: 'Diamond / Pearl', aliases: ['Lake Verity', 'Lake Valor', 'Lake Acuity', 'Go Ichinose'] }],
 ]);
+group('Pokémon', ['Anime', 'Film'], 'pokeball', [
+  ['catalogue-lugias-song', 'Lugia’s Song', { titleJa: 'ルギアの歌', version: 'Pokémon the Movie 2000', aliases: ['Lugias Song', 'Lugia', 'Pokémon 2000', 'The Power of One'] }],
+]);
 group('Undertale', ['Games'], 'heart', [
   ['catalogue-megalovania', 'Megalovania', { titleJa: 'メガロバニア' }],
   ['catalogue-once-upon-a-time', 'Once Upon a Time', { titleJa: 'むかしむかし' }],
@@ -191,6 +194,10 @@ group('Doom', ['Games'], 'gamepad', [
 ]);
 group('Super Smash Bros.', ['Games'], 'gamepad', [
   ['catalogue-smash-melee-menu', 'Menu', { titleJa: 'メニュー', version: 'Super Smash Bros. Melee', aliases: ['Main Menu', 'Melee Menu', 'SSBM', 'Nintendo'] }],
+  ['catalogue-smash-ultimate-lifelight', 'Lifelight', { titleJa: 'ライフライト', version: 'Super Smash Bros. Ultimate', aliases: ['Smash Ultimate main theme', 'Super Smash Bros. Ultimate theme', 'Hideki Sakamoto', 'Nintendo'] }],
+]);
+group('Star Fox', ['Games'], 'gamepad', [
+  ['catalogue-star-fox-64-corneria', 'Corneria', { titleJa: 'コーネリア', version: 'Star Fox 64', aliases: ['Corneria theme', 'Starfox 64', 'Lylat Wars', 'Hajime Wakai', 'Koji Kondo', 'Nintendo'] }],
 ]);
 group('Animal Crossing', ['Games'], 'gamepad', [
   ['catalogue-animal-crossing-8-am', '8:00 AM', { titleJa: '午前8時', aliases: ['Hourly Music', '8 AM', 'Kazumi Totaka', 'Nintendo'] }],
@@ -220,6 +227,12 @@ group('Clair Obscur: Expedition 33', ['Games'], 'gamepad', [
   ['catalogue-clair-obscur-lumiere', 'Lumière', { titleJa: 'リュミエール', version: 'Verse and pre-chorus', aliases: ['Lumiere', 'Lorien Testard', 'Main theme', 'Expedition 33'] }],
   ['catalogue-clair-obscur-alicia', 'Alicia', { titleJa: 'アリシア', version: 'Chorus', aliases: ['Lorien Testard', 'Expedition 33'] }],
   ['catalogue-clair-obscur-une-vie-a-taimer', 'Une vie à t’aimer', { titleJa: '愛する人生', version: 'Verse', aliases: ['Une vie à t\'aimer', 'Une vie a t\'aimer', 'Lorien Testard', 'Expedition 33'] }],
+]);
+group('Grand Theft Auto', ['Games'], 'gamepad', [
+  ['catalogue-gta-san-andreas-theme', 'Main Theme', { titleJa: 'メインテーマ', version: 'Grand Theft Auto: San Andreas', aliases: ['Theme from San Andreas', 'GTA San Andreas theme', 'GTA SA', 'Michael Hunter'] }],
+  ['catalogue-gta-iv-soviet-connection', 'Soviet Connection', { titleJa: 'ソビエト・コネクション', version: 'Grand Theft Auto IV', aliases: ['GTA IV theme', 'GTA 4 theme', 'Theme from GTA IV', 'Michael Hunter'] }],
+  ['catalogue-gta-vi-flower-in-a-hurricane', 'Flower In A Hurricane', { titleJa: 'フラワー・イン・ア・ハリケーン', version: 'Grand Theft Auto VI', aliases: ['Justice', 'Tame Impala', 'SZA', 'King Gizzard & the Lizard Wizard', 'GTA VI theme', 'GTA 6 theme', 'GTA 6 trailer song'] }],
+  ['catalogue-gta-vi-love-is-a-long-road', 'Love Is A Long Road', { titleJa: 'ラヴ・イズ・ア・ロング・ロード', version: 'Grand Theft Auto VI', aliases: ['Tom Petty', 'Full Moon Fever', 'GTA VI trailer', 'GTA 6 trailer song', 'GTA 6 trailer 1'] }],
 ]);
 // Anime
 group('Naruto', ['Anime'], 'konohaLeaf', [
@@ -283,6 +296,8 @@ group('KPop Demon Hunters', ['Film', 'Pop'], 'hunter', [
 group('Star Wars', ['Film'], 'empire', [
   ['catalogue-imperial-march', 'The Imperial March', { titleJa: '帝国のマーチ', aliases: ['John Williams'] }],
   ['catalogue-mandalorian', 'Main Theme', { titleJa: 'メインテーマ', version: 'The Mandalorian', aliases: ['Ludwig Göransson'], icon: 'film' }],
+  ['catalogue-star-wars-main-title', 'Main Title', { titleJa: 'メインテーマ', aliases: ['John Williams', 'A New Hope', 'Star Wars Main Theme', 'Star Wars Theme', 'Luke\'s Theme', 'Episode IV', 'Star Wars Episode IV: A New Hope'] }],
+  ['catalogue-star-wars-force-theme', 'The Force Theme', { titleJa: 'フォースのテーマ', version: 'A New Hope', aliases: ['John Williams', 'Binary Sunset', 'Force Theme', 'Episode IV', 'Star Wars Episode IV: A New Hope'] }],
   ['catalogue-duel-of-the-fates-brass', 'Duel of the Fates', { titleJa: '運命の闘い', version: 'The Phantom Menace', aliases: ['John Williams', 'Episode I', 'Star Wars: Episode I – The Phantom Menace'] }],
 ]);
 group('Pirates of the Caribbean', ['Film'], 'pirate', [['catalogue-pirate', 'He’s a Pirate', { titleJa: '彼こそが海賊', aliases: ['Hans Zimmer', 'Klaus Badelt'] }]]);
@@ -291,11 +306,14 @@ group('The Lord of the Rings', ['Film'], 'film', [
   ['catalogue-concerning-hobbits', 'Concerning Hobbits', { titleJa: 'ホビットについて', aliases: ['Howard Shore'] }],
   ['catalogue-evenstar', 'Evenstar', { titleJa: '宵の明星', aliases: ['Howard Shore'] }],
   ['catalogue-may-it-be', 'May It Be', { titleJa: 'メイ・イット・ビー', aliases: ['Enya'] }],
+  ['catalogue-in-dreams', 'In Dreams', { titleJa: 'イン・ドリームス', version: 'The Fellowship of the Ring', aliases: ['Howard Shore', 'Fran Walsh', 'Edward Ross', 'The Breaking of the Fellowship'] }],
   ['catalogue-hobbit-misty-mountains', 'Misty Mountains', { titleJa: '霧ふり山脈', version: 'The Hobbit: An Unexpected Journey', aliases: ['Howard Shore', 'Plan 9', 'David Donaldson', 'David Long', 'Steve Roche', 'Janet Roddick', 'Richard Armitage', 'Far Over the Misty Mountains Cold', 'Misty Mountains Cold', 'The Hobbit'] }],
 ]);
 group('Indiana Jones', ['Film'], 'film', [['catalogue-raiders-march', 'The Raiders March', { titleJa: 'レイダース・マーチ', aliases: ['John Williams'] }]]);
+group('The Avengers', ['Film'], 'film', [['catalogue-avengers-main-theme', 'Main Theme', { titleJa: 'メインテーマ', aliases: ['The Avengers', 'The Avengers (2012)', 'Avengers theme', 'Alan Silvestri', 'Marvel', 'Avengers: Doomsday'] }]]);
 group('Jurassic Park', ['Film'], 'film', [['catalogue-jurassic-park', 'Main Theme', { titleJa: 'メインテーマ', aliases: ['John Williams'] }]]);
 group('James Bond', ['Film'], 'film', [['catalogue-james-bond', 'Main Theme', { titleJa: 'メインテーマ', aliases: ['James Bond Theme', 'Monty Norman'] }]]);
+group('Power Rangers', ['Film'], 'film', [['catalogue-go-go-power-rangers', 'Go Go Power Rangers', { titleJa: 'ゴー・ゴー・パワーレンジャー', version: 'Mighty Morphin Power Rangers', aliases: ['Mighty Morphin Power Rangers theme', 'Power Rangers theme', 'Ron Wasserman'] }]]);
 group('Mission: Impossible', ['Film'], 'film', [['catalogue-mission-impossible', 'Main Theme', { titleJa: 'メインテーマ', aliases: ['Lalo Schifrin'] }]]);
 group('The Pink Panther', ['Film'], 'film', [['catalogue-pink-panther', 'Main Theme', { titleJa: 'メインテーマ', aliases: ['Henry Mancini'] }]]);
 group('Chariots of Fire', ['Film'], 'film', [['catalogue-chariots-of-fire', 'Main Theme', { titleJa: 'メインテーマ', aliases: ['Vangelis'] }]]);
@@ -304,6 +322,7 @@ group('Interstellar', ['Film'], 'film', [['catalogue-cornfield-chase', 'Cornfiel
 group('The X-Files', ['Film'], 'film', [['catalogue-x-files', 'Main Theme', { titleJa: 'メインテーマ', aliases: ['Mark Snow'] }]]);
 group('Knight Rider', ['Film'], 'film', [['catalogue-knight-rider', 'Main Theme', { titleJa: 'メインテーマ', aliases: ['Stu Phillips'] }]]);
 group('The Simpsons', ['Film'], 'film', [['catalogue-simpsons', 'Main Theme', { titleJa: 'メインテーマ', aliases: ['Danny Elfman'] }]]);
+group('Peanuts', ['Film'], 'film', [['catalogue-linus-and-lucy-ostinato', 'Linus and Lucy', { titleJa: 'ライナス・アンド・ルーシー', version: 'A Charlie Brown Christmas', aliases: ['Vince Guaraldi', 'Vince Guaraldi Trio', 'Charlie Brown', 'Snoopy', 'Peanuts Theme', 'Christmas'] }]]);
 group('The Good, the Bad and the Ugly', ['Film'], 'film', [
   ['catalogue-good-bad-ugly-main-theme', 'Main Theme', { titleJa: 'メインテーマ', aliases: ['Ennio Morricone', 'Il buono, il brutto, il cattivo'] }],
 ]);
@@ -348,6 +367,13 @@ group('Beauty and the Beast', ['Film'], 'film', [
 ]);
 group('Aladdin', ['Film'], 'film', [
   ['catalogue-prince-ali', 'Prince Ali', { titleJa: 'プリンス・アリ', version: 'Film (1992)', aliases: ['Alan Menken', 'Howard Ashman', 'Robin Williams'] }],
+  ['catalogue-a-whole-new-world', 'A Whole New World', { titleJa: 'ホール・ニュー・ワールド', version: 'Film (1992)', aliases: ['Alan Menken', 'Tim Rice', 'Brad Kane', 'Lea Salonga', 'Peabo Bryson', 'Regina Belle', 'Aladdin'] }],
+]);
+group('Tangled', ['Film'], 'film', [
+  ['catalogue-i-see-the-light', 'I See the Light', { titleJa: '輝く未来', version: 'Film (2010)', aliases: ['Alan Menken', 'Glenn Slater', 'Mandy Moore', 'Zachary Levi', 'Rapunzel'] }],
+]);
+group('Frozen', ['Film'], 'film', [
+  ['catalogue-let-it-go', 'Let It Go', { titleJa: 'レット・イット・ゴー', version: 'Film (2013)', aliases: ['Idina Menzel', 'Kristen Anderson-Lopez', 'Robert Lopez', 'Disney Frozen'] }],
 ]);
 group('Pocahontas', ['Film'], 'film', [
   ['catalogue-just-around-the-riverbend', 'Just Around the Riverbend', { titleJa: '川の向こうで', version: 'Film (1995)', aliases: ['Alan Menken', 'Stephen Schwartz', 'Judy Kuhn', 'Riverbend'] }],
@@ -359,6 +385,18 @@ group('Les Misérables', ['Film'], 'film', [
   ['catalogue-do-you-hear-the-people-sing', 'Do You Hear the People Sing?', { titleJa: '民衆の歌', version: 'Musical (1980)', aliases: ['Claude-Michel Schönberg', 'Alain Boublil', 'Herbert Kretzmer', 'Les Mis', 'Les Miserables'] }],
 ]);
 
+group('Moana', ['Film'], 'film', [
+  ['catalogue-how-far-ill-go', 'How Far I’ll Go', { titleJa: 'どこまでも', aliases: ['Moana (2016)', 'Lin-Manuel Miranda', 'Auliʻi Cravalho', 'Auli’i Cravalho', 'How Far Ill Go', 'Vaiana', 'Disney'] }],
+]);
+group('Titanic', ['Film', 'Pop'], 'film', [
+  ['catalogue-my-heart-will-go-on', 'My Heart Will Go On', { titleJa: 'マイ・ハート・ウィル・ゴー・オン', aliases: ['Titanic (1997)', 'Céline Dion', 'Celine Dion', 'James Horner', 'Will Jennings', 'Love Theme from Titanic'] }],
+]);
+group('The Little Mermaid', ['Film'], 'film', [
+  ['catalogue-part-of-your-world', 'Part of Your World', { titleJa: 'パート・オブ・ユア・ワールド', aliases: ['The Little Mermaid (1989)', 'Alan Menken', 'Howard Ashman', 'Jodi Benson', 'Ariel', 'Disney'] }],
+]);
+group('Mulan', ['Film'], 'film', [
+  ['catalogue-ill-make-a-man-out-of-you', 'I’ll Make a Man Out of You', { titleJa: '闘志を燃やせ', aliases: ['Mulan (1998)', 'Matthew Wilder', 'David Zippel', 'Donny Osmond', 'Ill Make a Man Out of You', 'Be a Man', 'Disney'] }],
+]);
 group('Spider-Man', ['Film'], 'film', [
   ['catalogue-spider-man-1967-theme', 'Main Theme', { titleJa: 'メインテーマ', version: '1967 cartoon', aliases: ['Spider-Man', 'Spider-Man theme', 'Spider-Man 1967', 'Bob Harris', 'Paul Francis Webster'] }],
 ]);
@@ -463,6 +501,21 @@ group('Pop', ['Pop'], 'microphone', [
   ['catalogue-feliz-navidad', 'Feliz Navidad', { titleJa: 'フェリス・ナビダ', artist: 'José Feliciano', aliases: ['José Feliciano', 'Christmas'] }],
   ['catalogue-jingle-bell-rock', 'Jingle Bell Rock', { titleJa: 'ジングル・ベル・ロック', artist: 'Bobby Helms', aliases: ['Bobby Helms', 'Christmas'] }],
   ['catalogue-rudolph-the-red-nosed-reindeer', 'Rudolph the Red-Nosed Reindeer', { titleJa: '赤鼻のトナカイ', artist: 'Gene Autry', aliases: ['Gene Autry', 'Johnny Marks', 'Christmas'] }],
+  ['catalogue-billie-jean-bass-riff', 'Billie Jean', { titleJa: 'ビリー・ジーン', artist: 'Michael Jackson', aliases: ['Thriller', 'Quincy Jones', 'Louis Johnson'], icon: 'waveform' }],
+  ['catalogue-boston-chorus', 'Boston', { titleJa: 'ボストン', artist: 'Stella Lefty', aliases: ['Long Way Home', 'Is This Heaven?', 'Stick Season', 'Noah Kahan'] }],
+  ['catalogue-see-you-again', 'See You Again', { titleJa: 'シー・ユー・アゲイン', artist: 'Wiz Khalifa & Charlie Puth', aliases: ['Furious 7', 'Fast & Furious', 'Paul Walker tribute'] }],
+  ['catalogue-im-good-blue', 'I’m Good (Blue)', { titleJa: 'アイム・グッド（ブルー）', artist: 'David Guetta & Bebe Rexha', aliases: ['Im Good', 'I\'m Good', 'Blue (Da Ba Dee)', 'Eiffel 65'] }],
+  ['catalogue-senorita', 'Señorita', { titleJa: 'セニョリータ', artist: 'Shawn Mendes & Camila Cabello', aliases: ['Senorita'] }],
+  ['catalogue-apt', 'APT.', { titleJa: 'アパトゥ', artist: 'ROSÉ & Bruno Mars', aliases: ['APT', 'Apateu', 'Rose', 'Blackpink'] }],
+  ['catalogue-wonderful-christmastime-refrain', 'Wonderful Christmastime', { titleJa: 'ワンダフル・クリスマスタイム', artist: 'Paul McCartney', aliases: ['Wonderful Christmas Time', 'Wings', 'Christmas'], icon: 'star' }],
+  ['catalogue-let-it-snow', 'Let It Snow! Let It Snow! Let It Snow!', { titleJa: 'レット・イット・スノウ', artist: 'Dean Martin', aliases: ['Let It Snow', 'Frank Sinatra', 'Sammy Cahn', 'Jule Styne', 'Christmas'], icon: 'star' }],
+  ['catalogue-its-the-most-wonderful-time-of-the-year', 'It’s the Most Wonderful Time of the Year', { titleJa: 'イッツ・ザ・モスト・ワンダフル・タイム・オブ・ザ・イヤー', artist: 'Andy Williams', aliases: ['It\'s the Most Wonderful Time of the Year', 'Most Wonderful Time of the Year', 'Edward Pola', 'George Wyle', 'Christmas'], icon: 'star' }],
+  ['catalogue-santa-tell-me', 'Santa Tell Me', { titleJa: 'サンタ・テル・ミー', artist: 'Ariana Grande', aliases: ['Christmas'], icon: 'star' }],
+  ['catalogue-snowman', 'Snowman', { titleJa: 'スノーマン', artist: 'Sia', aliases: ['Everyday Is Christmas', 'Christmas'], icon: 'star' }],
+  ['catalogue-underneath-the-tree', 'Underneath the Tree', { titleJa: 'アンダーニース・ザ・ツリー', artist: 'Kelly Clarkson', aliases: ['Wrapped in Red', 'Christmas'], icon: 'star' }],
+  ['catalogue-happy-xmas-war-is-over', 'Happy Xmas (War Is Over)', { titleJa: 'ハッピー・クリスマス', artist: 'John Lennon & Yoko Ono', aliases: ['Happy Xmas', 'Happy Christmas', 'War Is Over', 'So This Is Christmas', 'Plastic Ono Band', 'Christmas'], icon: 'star' }],
+  ['catalogue-hallelujah', 'Hallelujah', { titleJa: 'ハレルヤ', artist: 'Pentatonix', aliases: ['Leonard Cohen', 'Jeff Buckley', 'Christmas'], icon: 'star' }],
+  ['catalogue-sleigh-ride', 'Sleigh Ride', { titleJa: 'スレイ・ライド', artist: 'The Ronettes', aliases: ['Ronettes', 'Leroy Anderson', 'Mitchell Parish', 'Christmas'], icon: 'star' }],
 ]);
 
 // Classics
@@ -477,6 +530,7 @@ group('Classics', ['Classics'], 'lyre', [
   ['catalogue-mozart-rondo-alla-turca', 'Rondo alla Turca', { titleJa: 'トルコ行進曲', artist: 'Wolfgang Amadeus Mozart', version: 'Piano Sonata No. 11, K. 331', aliases: ['Mozart', 'Turkish March', 'Alla Turca', 'K. 331', 'Marcia alla turca'] }],
   ['catalogue-bach-minuet-in-g', 'Minuet in G', { titleJa: 'メヌエット ト長調', artist: 'Christian Petzold', version: 'Notebook for Anna Magdalena Bach, BWV Anh. 114', aliases: ['Johann Sebastian Bach', 'Bach', 'BWV Anh. 114', 'Minuet in G major', 'Menuet', 'Petzold'] }],
   ['catalogue-greensleeves-verse', 'Greensleeves', { titleJa: 'グリーンスリーブス', artist: 'Traditional', aliases: ['Green Sleeves', 'English folk song'], icon: 'flower' }],
+  ['catalogue-bella-ciao', 'Bella Ciao', { titleJa: 'ベラ・チャオ', artist: 'Traditional', aliases: ['Italian folk song', 'La Casa de Papel', 'Money Heist', 'Partisan song'], icon: 'flower' }],
   ['catalogue-brahms-lullaby', 'Lullaby', { titleJa: 'ブラームスの子守歌', artist: 'Johannes Brahms', version: 'Wiegenlied, Op. 49 No. 4', aliases: ['Brahms', 'Brahms’ Lullaby', 'Wiegenlied', 'Cradle Song', 'Op. 49 No. 4'], icon: 'moon' }],
   ['catalogue-swan-lake-theme', 'Swan Lake', { titleJa: '白鳥の湖', artist: 'Pyotr Ilyich Tchaikovsky', version: 'Swan theme, Op. 20', aliases: ['Tchaikovsky', 'Swan Theme', 'Le Lac des cygnes', 'Lebedinoye ozero', 'Op. 20'] }],
   ['catalogue-we-wish-you-a-merry-christmas', 'We Wish You a Merry Christmas', { titleJa: 'ウィー・ウィッシュ・ユー・ア・メリー・クリスマス', artist: 'Traditional', aliases: ['English carol', 'West Country carol', 'Christmas carol'], icon: 'star' }],
@@ -490,6 +544,7 @@ group('Classics', ['Classics'], 'lyre', [
   ['catalogue-daisy-bell', 'Daisy Bell', { titleJa: 'デイジー・ベル', artist: 'Harry Dacre', aliases: ['Bicycle Built for Two', 'Daisy Daisy', 'HAL 9000', 'Daisy Bell (Bicycle Built for Two)'] }],
   ['catalogue-jingle-bells', 'Jingle Bells', { titleJa: 'ジングルベル', artist: 'Traditional', aliases: ['Christmas carol', 'James Lord Pierpont', 'Christmas'], icon: 'star' }],
   ['catalogue-carol-of-the-bells', 'Carol of the Bells', { titleJa: 'キャロル・オブ・ザ・ベルズ', artist: 'Mykola Leontovych', version: 'Wilhousky arrangement', aliases: ['Leontovych', 'Peter Wilhousky', 'Shchedryk', 'Christmas carol'], icon: 'star' }],
+  ['catalogue-sugar-plum-fairy', 'Dance of the Sugar Plum Fairy', { titleJa: '金平糖の精の踊り', artist: 'Pyotr Ilyich Tchaikovsky', version: 'The Nutcracker, Op. 71', aliases: ['Tchaikovsky', 'Sugar Plum Fairy', 'Nutcracker', 'Danse de la Fée Dragée', 'Dance of the Candy Fairy', 'Christmas'], icon: 'star' }],
   ['catalogue-nanny-nanny-boo-boo', 'Nanny Nanny Boo Boo', { titleJa: 'ナニー・ナニー・ブー・ブー', artist: 'Traditional', aliases: ['playground chant', 'teasing chant', 'children’s song'] }],
 ]);
 

@@ -3914,5 +3914,486 @@ export const CATALOGUE_INDEX: readonly (TrackSummary & { readonly beatsPerBar: n
       "score": 3.94,
       "level": "medium"
     }
+  },
+  {
+    "id": "catalogue-gta-san-andreas-theme",
+    "title": "Theme from San Andreas",
+    "subtitle": "The lead synth hook of the Grand Theft Auto: San Andreas theme, stated twice: the low G pickup leaping to the high G, the E-flat D turn down to C, then the B-flat C answer that falls back to G",
+    "titleJa": "サンアンドレアスのテーマ",
+    "subtitleJa": "リードシンセのフック（2回）",
+    "tempoBpm": 97.00010993345792,
+    "beatsPerBar": 4,
+    "difficulty": {
+      "score": 6.57,
+      "level": "hard"
+    }
+  },
+  {
+    "id": "catalogue-gta-iv-soviet-connection",
+    "title": "Soviet Connection",
+    "subtitle": "The driving string ostinato of the Grand Theft Auto IV theme, two four-bar statements: C, D and E-flat over the repeated G, turning down through B",
+    "titleJa": "ソビエト・コネクション",
+    "subtitleJa": "ストリングスのオスティナート（2回）",
+    "tempoBpm": 146.00032120070665,
+    "beatsPerBar": 4,
+    "difficulty": {
+      "score": 9.02,
+      "level": "expert"
+    }
+  },
+  {
+    "id": "catalogue-gta-vi-flower-in-a-hurricane",
+    "title": "Flower In A Hurricane",
+    "subtitle": "The sung chorus of the Grand Theft Auto VI launch trailer song: the repeated G-sharp falling through F-sharp to E, the D-sharp E turns, the low G-sharp B climb and the D-sharp line that settles on C-sharp",
+    "titleJa": "フラワー・イン・ア・ハリケーン",
+    "subtitleJa": "サビ",
+    "tempoBpm": 126.000126000126,
+    "beatsPerBar": 4,
+    "difficulty": {
+      "score": 4.83,
+      "level": "medium"
+    }
+  },
+  {
+    "id": "catalogue-sugar-plum-fairy",
+    "title": "Dance of the Sugar Plum Fairy",
+    "subtitle": "The celesta theme, both phrases: G E G F-sharp settling on E, the chromatic D, C-sharp, C descent to B, then the answer that climbs to the high G and falls back through F-sharp and E to D-sharp",
+    "titleJa": "金平糖の精の踊り",
+    "subtitleJa": "チェレスタのテーマ（2フレーズ）",
+    "tempoBpm": 109.00014170018422,
+    "beatsPerBar": 4,
+    "difficulty": {
+      "score": 4.77,
+      "level": "medium"
+    }
+  },
+  {
+    "id": "catalogue-avengers-main-theme",
+    "title": "The Avengers",
+    "subtitle": "The first full statement of the Avengers main theme: the held E, the E E B rise to the long A, the G F-sharp fall back to E, then E E B C-sharp A and the held B",
+    "titleJa": "アベンジャーズのテーマ",
+    "subtitleJa": "メインテーマの最初の完全な一節",
+    "tempoBpm": 120,
+    "beatsPerBar": 4,
+    "difficulty": {
+      "score": 1.76,
+      "level": "easy"
+    }
+  },
+  {
+    "id": "catalogue-gta-vi-love-is-a-long-road",
+    "title": "Love Is A Long Road",
+    "subtitle": "The chorus of Love Is A Long Road as the first GTA VI trailer plays it: the held F-sharp falling to B, then the chromatic B D F-sharp F E D D B, twice",
+    "titleJa": "ラヴ・イズ・ア・ロング・ロード",
+    "subtitleJa": "サビ",
+    "tempoBpm": 116.00008506672904,
+    "beatsPerBar": 4,
+    "difficulty": {
+      "score": 3.67,
+      "level": "medium"
+    }
+  },
+  {
+    "id": "catalogue-a-whole-new-world",
+    "title": "A Whole New World",
+    "subtitle": "The complete chorus of the Aladdin duet, from the opening rise to the high D and down to the final D",
+    "titleJa": "ホール・ニュー・ワールド",
+    "subtitleJa": "コーラス全体",
+    "tempoBpm": 131.00007641671124,
+    "beatsPerBar": 4,
+    "difficulty": {
+      "score": 4.53,
+      "level": "medium"
+    }
+  },
+  {
+    "id": "catalogue-let-it-go",
+    "title": "Let It Go",
+    "subtitle": "The chorus of the Frozen anthem from the first rising call to the held E-flat that ends it",
+    "titleJa": "レット・イット・ゴー",
+    "subtitleJa": "サビ",
+    "tempoBpm": 137.00006393336318,
+    "beatsPerBar": 4,
+    "difficulty": {
+      "score": 4.37,
+      "level": "medium"
+    }
+  },
+  {
+    "id": "catalogue-how-far-ill-go",
+    "title": "How Far I'll Go",
+    "subtitle": "The complete chorus of the Moana anthem: the rising E F-sharp G-sharp calls, the climbs to C-sharp and the descent to the final E",
+    "titleJa": "どこまでも",
+    "subtitleJa": "サビ（完全版）",
+    "tempoBpm": 169.0002788504601,
+    "beatsPerBar": 4,
+    "difficulty": {
+      "score": 5.02,
+      "level": "medium"
+    }
+  },
+  {
+    "id": "catalogue-my-heart-will-go-on",
+    "title": "My Heart Will Go On",
+    "subtitle": "The complete chorus of the Titanic love theme in E: the E F-sharp B rise to the high B, both halves, ending on the held E",
+    "titleJa": "マイ・ハート・ウィル・ゴー・オン",
+    "subtitleJa": "サビ（完全版）",
+    "tempoBpm": 99.000099000099,
+    "beatsPerBar": 4,
+    "difficulty": {
+      "score": 2.49,
+      "level": "easy"
+    }
+  },
+  {
+    "id": "catalogue-part-of-your-world",
+    "title": "Part of Your World",
+    "subtitle": "The chorus of The Little Mermaid wish song in F: two A F G A calls, the C B-flat line, the fall to low C and the cadence on F",
+    "titleJa": "パート・オブ・ユア・ワールド",
+    "subtitleJa": "サビ",
+    "tempoBpm": 67.00002903334591,
+    "beatsPerBar": 4,
+    "difficulty": {
+      "score": 4.11,
+      "level": "medium"
+    }
+  },
+  {
+    "id": "catalogue-in-dreams",
+    "title": "In Dreams",
+    "subtitle": "The complete hymn verse of In Dreams in D: four lines from F-sharp A F-sharp E D, then the two rising lines to D5 and F-sharp5",
+    "titleJa": "イン・ドリームス",
+    "subtitleJa": "賛美歌のバース全体",
+    "tempoBpm": 76.00006586672374,
+    "beatsPerBar": 4,
+    "difficulty": {
+      "score": 2.92,
+      "level": "easy"
+    }
+  },
+  {
+    "id": "catalogue-ill-make-a-man-out-of-you",
+    "title": "I'll Make a Man Out of You",
+    "subtitle": "The first verse of the Mulan training song in E minor: the E B D A B D riff stated twice, then the lower line ending on E",
+    "titleJa": "闘志を燃やせ",
+    "subtitleJa": "最初のヴァース",
+    "tempoBpm": 114.0001710002565,
+    "beatsPerBar": 4,
+    "difficulty": {
+      "score": 3.85,
+      "level": "medium"
+    }
+  },
+  {
+    "id": "catalogue-bella-ciao",
+    "title": "Bella Ciao",
+    "subtitle": "One complete stanza of the Italian folk song in D minor: three A D E F D calls, the climb to the repeated A and the B-flat line, and the fall back to D",
+    "titleJa": "ベラ・チャオ",
+    "subtitleJa": "1番（完全版）",
+    "tempoBpm": 112.00005973336519,
+    "beatsPerBar": 4,
+    "difficulty": {
+      "score": 5.39,
+      "level": "medium"
+    }
+  },
+  {
+    "id": "catalogue-see-you-again",
+    "title": "See You Again",
+    "subtitle": "The opening hook of See You Again, the first half of the chorus: the B-flat D F pickup rising to the held G, the B-flat C C B-flat D C answer, and the line that falls from A back to the low G",
+    "titleJa": "シー・ユー・アゲイン",
+    "subtitleJa": "サビの前半",
+    "tempoBpm": 80,
+    "beatsPerBar": 4,
+    "difficulty": {
+      "score": 5.03,
+      "level": "medium"
+    }
+  },
+  {
+    "id": "catalogue-im-good-blue",
+    "title": "I'm Good (Blue)",
+    "subtitle": "The chorus of I'm Good (Blue): the B-flat G B-flat C C A B-flat figure answered by the climb to E-flat, four times, then the falling close on G",
+    "titleJa": "アイム・グッド（ブルー）",
+    "subtitleJa": "サビ",
+    "tempoBpm": 128,
+    "beatsPerBar": 4,
+    "difficulty": {
+      "score": 6.5,
+      "level": "hard"
+    }
+  },
+  {
+    "id": "catalogue-senorita",
+    "title": "Señorita",
+    "subtitle": "The chorus of Señorita: the B C B A B pickup into the C A E fall, the same line on G, then the repeated high Cs over F and the B C B C turn home to G",
+    "titleJa": "セニョリータ",
+    "subtitleJa": "サビ",
+    "tempoBpm": 118.0001337334849,
+    "beatsPerBar": 4,
+    "difficulty": {
+      "score": 5.77,
+      "level": "hard"
+    }
+  },
+  {
+    "id": "catalogue-i-see-the-light",
+    "title": "I See the Light",
+    "subtitle": "The first chorus of the Tangled lantern duet, three lines from the rising A-B-C call to the low C that closes it",
+    "titleJa": "輝く未来",
+    "subtitleJa": "最初のコーラス",
+    "tempoBpm": 90.00009000009,
+    "beatsPerBar": 4,
+    "difficulty": {
+      "score": 3.24,
+      "level": "easy"
+    }
+  },
+  {
+    "id": "catalogue-star-wars-force-theme",
+    "title": "The Force Theme",
+    "subtitle": "The complete Force theme as the solo horn states it in Binary Sunset: the rising antecedent and the answer that climbs to the high tonic and settles on the low one",
+    "titleJa": "フォースのテーマ",
+    "subtitleJa": "ソロホルンによるテーマ全体",
+    "tempoBpm": 65.000065000065,
+    "beatsPerBar": 4,
+    "difficulty": {
+      "score": 3.35,
+      "level": "easy"
+    }
+  },
+  {
+    "id": "catalogue-apt",
+    "title": "APT.",
+    "subtitle": "The sung chorus of APT.: the G-sharp G-sharp G-sharp, G G G call falling to D, climbing back through E-flat F to G, twice, the second time ending B-flat E-flat D E-flat on the tonic",
+    "titleJa": "アパトゥ",
+    "subtitleJa": "サビ（完全版）",
+    "tempoBpm": 149.50029526308313,
+    "beatsPerBar": 4,
+    "difficulty": {
+      "score": 5.71,
+      "level": "hard"
+    }
+  },
+  {
+    "id": "catalogue-go-go-power-rangers",
+    "title": "Go Go Power Rangers",
+    "subtitle": "The chorus of the Mighty Morphin Power Rangers theme: the sung E E D E G E call answered by the E B A G F-sharp guitar riff, both twice, then the repeated-F line that turns on G and lands on the long E",
+    "titleJa": "ゴー・ゴー・パワーレンジャー",
+    "subtitleJa": "サビ",
+    "tempoBpm": 187.00035841735362,
+    "beatsPerBar": 4,
+    "difficulty": {
+      "score": 4.23,
+      "level": "medium"
+    }
+  },
+  {
+    "id": "catalogue-smash-ultimate-lifelight",
+    "title": "Lifelight",
+    "subtitle": "The chorus of Lifelight, the Super Smash Bros. Ultimate main theme: four repeated Gs falling through F E-flat F to C, four As falling to the B-flat G cadence, then the climb through C-sharp E and B-flat to the held A",
+    "titleJa": "ライフライト",
+    "subtitleJa": "サビ",
+    "tempoBpm": 132.000132000132,
+    "beatsPerBar": 4,
+    "difficulty": {
+      "score": 4.93,
+      "level": "medium"
+    }
+  },
+  {
+    "id": "catalogue-star-fox-64-corneria",
+    "title": "Corneria",
+    "subtitle": "The main theme of Corneria in Star Fox 64: the strings line F A-flat E-flat D-flat, F A-flat D-flat C, F A-flat C B-flat D-flat A-flat into the long F and G-flat, stated twice, the second time resolving through G to the long B-flat",
+    "titleJa": "コーネリア",
+    "subtitleJa": "ストリングスのメインテーマ（2回）",
+    "tempoBpm": 143.000143000143,
+    "beatsPerBar": 6,
+    "difficulty": {
+      "score": 5.87,
+      "level": "hard"
+    }
+  },
+  {
+    "id": "catalogue-lugias-song",
+    "title": "Lugia’s Song",
+    "subtitle": "The opening statement of Lugia’s Song: E G F-sharp D E falling to the held low B, then E G F-sharp and the low B rising through E G to the held B an octave higher",
+    "titleJa": "ルギアの歌",
+    "subtitleJa": "冒頭の一節",
+    "tempoBpm": 75,
+    "beatsPerBar": 4,
+    "difficulty": {
+      "score": 2.63,
+      "level": "easy"
+    }
+  },
+  {
+    "id": "catalogue-billie-jean-bass-riff",
+    "title": "Billie Jean",
+    "subtitle": "Opening bass riff of Billie Jean: F#2 C#2 E2 F#2 E2 C#2 B1 C#2 in staccato eighths, one bar per statement, four statements as the bass plays it alone at the start of the song (F# minor, 117 BPM)",
+    "titleJa": "ビリー・ジーン",
+    "subtitleJa": "冒頭のベースリフ",
+    "tempoBpm": 117.000117000117,
+    "beatsPerBar": 4,
+    "difficulty": {
+      "score": 7.34,
+      "level": "hard"
+    }
+  },
+  {
+    "id": "catalogue-linus-and-lucy-ostinato",
+    "title": "Linus and Lucy",
+    "subtitle": "The left-hand ostinato that opens Linus and Lucy: low A-flat, E-flat, A-flat in a jumping pattern, twice on the tonic and twice turning to F, played twice through as the piano starts alone, landing on the low A-flat where the melody enters (A-flat major, 160 BPM)",
+    "titleJa": "ライナス・アンド・ルーシー",
+    "subtitleJa": "冒頭の左手オスティナート",
+    "tempoBpm": 160,
+    "beatsPerBar": 4,
+    "difficulty": {
+      "score": 5.61,
+      "level": "hard"
+    }
+  },
+  {
+    "id": "catalogue-wonderful-christmastime-refrain",
+    "title": "Wonderful Christmastime",
+    "subtitle": "The first verse and title refrain of Wonderful Christmastime: four short rising calls F#3 B3 C#4 D#4, then the title refrain twice, D#4 C#4 E4 with a quick turn, falling through D#4 to the repeated low B3 (B major, 95 BPM)",
+    "titleJa": "ワンダフル・クリスマスタイム",
+    "subtitleJa": "最初のヴァースとタイトルリフレイン",
+    "tempoBpm": 95.00014250021376,
+    "beatsPerBar": 4,
+    "difficulty": {
+      "score": 4.31,
+      "level": "medium"
+    }
+  },
+  {
+    "id": "catalogue-boston-chorus",
+    "title": "Boston",
+    "subtitle": "The chorus of Boston, whose melody interpolates Stick Season: G4-E4 calls that rise to A4 twice, then the descending answer that settles through F4 E4 D4 onto the low C4 (C major, 126 BPM)",
+    "titleJa": "ボストン",
+    "subtitleJa": "サビ",
+    "tempoBpm": 126.000126000126,
+    "beatsPerBar": 4,
+    "difficulty": {
+      "score": 6.08,
+      "level": "hard"
+    }
+  },
+  {
+    "id": "catalogue-star-wars-main-title",
+    "title": "Main Title",
+    "subtitle": "The first statement of the Star Wars main theme, from the B-flat downbeat: B-flat4 and F5 held, then the E-flat D C triplet into the high B-flat twice, and the E-flat D E-flat turn onto the held C5 (B-flat, 103 BPM). Owner exception (2026-12-01): starts on the B-flat without the F4 pickup triplet, which would make the statement span 17 semitones",
+    "titleJa": "メインテーマ",
+    "subtitleJa": "メインテーマの最初の一節",
+    "tempoBpm": 103.0000480666891,
+    "beatsPerBar": 4,
+    "difficulty": {
+      "score": 4.46,
+      "level": "medium"
+    }
+  },
+  {
+    "id": "catalogue-let-it-snow",
+    "title": "Let It Snow! Let It Snow! Let It Snow!",
+    "subtitle": "The complete A section of the Christmas standard, from the low pickup through the descending lines to the title refrain that lands on the tonic",
+    "titleJa": "レット・イット・スノウ",
+    "subtitleJa": "Aセクション全体",
+    "tempoBpm": 142.0000710000355,
+    "beatsPerBar": 4,
+    "difficulty": {
+      "score": 5.17,
+      "level": "medium"
+    }
+  },
+  {
+    "id": "catalogue-its-the-most-wonderful-time-of-the-year",
+    "title": "It's the Most Wonderful Time of the Year",
+    "subtitle": "The opening of the Andy Williams waltz: the title line, then the two answering lines that climb to the held high tonic",
+    "titleJa": "イッツ・ザ・モスト・ワンダフル・タイム・オブ・ザ・イヤー",
+    "subtitleJa": "冒頭のワルツ",
+    "tempoBpm": 204.00044880098736,
+    "beatsPerBar": 3,
+    "difficulty": {
+      "score": 5.4,
+      "level": "medium"
+    }
+  },
+  {
+    "id": "catalogue-santa-tell-me",
+    "title": "Santa Tell Me",
+    "subtitle": "The complete chorus of the Ariana Grande song: the rising title call answered by the falling line, twice, ending on the tonic",
+    "titleJa": "サンタ・テル・ミー",
+    "subtitleJa": "サビ（完全版）",
+    "tempoBpm": 96,
+    "beatsPerBar": 4,
+    "difficulty": {
+      "score": 5.41,
+      "level": "medium"
+    }
+  },
+  {
+    "id": "catalogue-snowman",
+    "title": "Snowman",
+    "subtitle": "The chorus of the Sia song: the two rising arpeggio lines and the falling answers, ending on the held high notes that close the chorus",
+    "titleJa": "スノーマン",
+    "subtitleJa": "サビ",
+    "tempoBpm": 210.00021000021,
+    "beatsPerBar": 6,
+    "difficulty": {
+      "score": 6.48,
+      "level": "hard"
+    }
+  },
+  {
+    "id": "catalogue-underneath-the-tree",
+    "title": "Underneath the Tree",
+    "subtitle": "The complete chorus of the Kelly Clarkson song: the title call and its falling answer, twice, ending on the tonic",
+    "titleJa": "アンダーニース・ザ・ツリー",
+    "subtitleJa": "サビ（完全版）",
+    "tempoBpm": 160,
+    "beatsPerBar": 4,
+    "difficulty": {
+      "score": 6.12,
+      "level": "hard"
+    }
+  },
+  {
+    "id": "catalogue-sleigh-ride",
+    "title": "Sleigh Ride",
+    "subtitle": "The Ronettes verse of Sleigh Ride: the bouncing opening line, the ring-a-ling answer, then the line that resolves to the tonic",
+    "titleJa": "スレイ・ライド",
+    "subtitleJa": "ヴァース",
+    "tempoBpm": 179.5004502469627,
+    "beatsPerBar": 4,
+    "difficulty": {
+      "score": 7.24,
+      "level": "hard"
+    }
+  },
+  {
+    "id": "catalogue-happy-xmas-war-is-over",
+    "title": "Happy Xmas (War Is Over)",
+    "subtitle": "The opening verse of the Lennon and Ono Christmas song: the rising title line, its answer, the climbing second line and the fall back to the tonic",
+    "titleJa": "ハッピー・クリスマス（戦争は終った）",
+    "subtitleJa": "冒頭のヴァース",
+    "tempoBpm": 75.20003208534702,
+    "beatsPerBar": 3,
+    "difficulty": {
+      "score": 2.21,
+      "level": "easy"
+    }
+  },
+  {
+    "id": "catalogue-hallelujah",
+    "title": "Hallelujah",
+    "subtitle": "The title refrain: two rising calls that fall back, then the long last call that steps down to the tonic",
+    "titleJa": "ハレルヤ",
+    "subtitleJa": "タイトルのリフレイン",
+    "tempoBpm": 181.00038915083667,
+    "beatsPerBar": 6,
+    "difficulty": {
+      "score": 1.83,
+      "level": "easy"
+    }
   }
 ];
