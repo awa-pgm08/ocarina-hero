@@ -252,6 +252,7 @@ group('Naruto', ['Anime'], 'konohaLeaf', [
 group('Neon Genesis Evangelion', ['Anime'], 'unit', [['catalogue-evangelion', 'A Cruel Angel’s Thesis', { titleJa: '残酷な天使のテーゼ', aliases: ['Evangelion'] }]]);
 group('Elfen Lied', ['Anime'], 'lily', [['catalogue-lilium', 'Lilium', { titleJa: 'リリウム' }]]);
 group('Death Note', ['Anime'], 'notebook', [['catalogue-l-theme', 'L’s Theme', { titleJa: 'Lのテーマ' }]]);
+group('Fairy Tail', ['Anime'], 'anime', [['catalogue-fairy-tail-main-theme', 'Main Theme', { titleJa: 'メインテーマ', aliases: ['FAIRY TAIL メインテーマ', 'Yasuharu Takanashi'] }]]);
 group('Sailor Moon', ['Anime'], 'moon', [['catalogue-moonlight', 'Moonlight Densetsu', { titleJa: 'ムーンライト伝説' }]]);
 group('Dragon Ball Z', ['Anime'], 'dragonball', [['catalogue-tapion', 'Tapion’s Theme', { titleJa: 'タピオンのテーマ' }]]);
 group('Attack on Titan', ['Anime'], 'wingsOfFreedom', [['catalogue-shinzou', 'Shinzou wo Sasageyo!', { titleJa: '心臓を捧げよ！' }]]);
@@ -301,6 +302,8 @@ group('Star Wars', ['Film'], 'empire', [
   ['catalogue-duel-of-the-fates-brass', 'Duel of the Fates', { titleJa: '運命の闘い', version: 'The Phantom Menace', aliases: ['John Williams', 'Episode I', 'Star Wars: Episode I – The Phantom Menace'] }],
 ]);
 group('Pirates of the Caribbean', ['Film'], 'pirate', [['catalogue-pirate', 'He’s a Pirate', { titleJa: '彼こそが海賊', aliases: ['Hans Zimmer', 'Klaus Badelt'] }]]);
+group('Wallace & Gromit', ['Film'], 'film', [['catalogue-wallace-gromit-main-theme', 'Main Theme', { titleJa: 'メインテーマ', version: 'A Grand Day Out', aliases: ['Julian Nott', 'Wallace and Gromit'] }]]);
+group('Beverly Hills Cop', ['Film'], 'film', [['catalogue-axel-f', 'Axel F', { titleJa: 'アクセル・F', aliases: ['Harold Faltermeyer', 'Crazy Frog', 'Le Flic de Beverly Hills'] }]]);
 group('Harry Potter', ['Film'], 'wizard', [['catalogue-hedwig', 'Hedwig’s Theme', { titleJa: 'ヘドウィグのテーマ', aliases: ['John Williams'] }]]);
 group('The Lord of the Rings', ['Film'], 'film', [
   ['catalogue-concerning-hobbits', 'Concerning Hobbits', { titleJa: 'ホビットについて', aliases: ['Howard Shore'] }],
@@ -503,6 +506,15 @@ group('Pop', ['Pop'], 'microphone', [
   ['catalogue-rudolph-the-red-nosed-reindeer', 'Rudolph the Red-Nosed Reindeer', { titleJa: '赤鼻のトナカイ', artist: 'Gene Autry', aliases: ['Gene Autry', 'Johnny Marks', 'Christmas'] }],
   ['catalogue-billie-jean-bass-riff', 'Billie Jean', { titleJa: 'ビリー・ジーン', artist: 'Michael Jackson', aliases: ['Thriller', 'Quincy Jones', 'Louis Johnson'], icon: 'waveform' }],
   ['catalogue-boston-chorus', 'Boston', { titleJa: 'ボストン', artist: 'Stella Lefty', aliases: ['Long Way Home', 'Is This Heaven?', 'Stick Season', 'Noah Kahan'] }],
+  ['catalogue-thunderstruck-riff', 'Thunderstruck', { titleJa: 'サンダー・ストラック', artist: 'AC/DC', aliases: ['The Razors Edge', 'Angus Young', 'ACDC'] }],
+  ['catalogue-smoke-on-the-water-riff', 'Smoke on the Water', { titleJa: 'スモーク・オン・ザ・ウォーター', artist: 'Deep Purple', aliases: ['Machine Head', 'Ritchie Blackmore'] }],
+  ['catalogue-u-cant-touch-this-bass-riff', 'U Can’t Touch This', { titleJa: 'ユー・キャント・タッチ・ジス', artist: 'MC Hammer', aliases: ['Can’t Touch This', 'Hammer Time', 'Super Freak', 'Rick James'] }],
+  ['catalogue-welcome-to-the-black-parade-piano-intro', 'Welcome to the Black Parade', { titleJa: 'ウェルカム・トゥ・ザ・ブラック・パレード', artist: 'My Chemical Romance', aliases: ['The Black Parade', 'MCR'] }],
+  ['catalogue-wonderwall-chorus', 'Wonderwall', { titleJa: 'ワンダーウォール', artist: 'Oasis', aliases: ['(What’s the Story) Morning Glory?', 'Noel Gallagher'] }],
+  ['catalogue-no-surprises-intro', 'No Surprises', { titleJa: 'ノー・サプライゼズ', artist: 'Radiohead', aliases: ['OK Computer', 'Thom Yorke'] }],
+  ['catalogue-avril-14th-piano', 'Avril 14th', { titleJa: 'アヴリル・フォーティーンス', artist: 'Aphex Twin', aliases: ['Drukqs', 'Richard D. James'] }],
+  ['catalogue-lamour-toujours-chorus', 'L’Amour Toujours', { titleJa: 'ラムール・トゥジュール', artist: 'Gigi D’Agostino', aliases: ['I’ll Fly With You'] }],
+  ['catalogue-mask-off-flute', 'Mask Off', { titleJa: 'マスク・オフ', artist: 'Future', aliases: ['Prison Song', 'Tommy Butler', 'Metro Boomin'] }],
   ['catalogue-see-you-again', 'See You Again', { titleJa: 'シー・ユー・アゲイン', artist: 'Wiz Khalifa & Charlie Puth', aliases: ['Furious 7', 'Fast & Furious', 'Paul Walker tribute'] }],
   ['catalogue-im-good-blue', 'I’m Good (Blue)', { titleJa: 'アイム・グッド（ブルー）', artist: 'David Guetta & Bebe Rexha', aliases: ['Im Good', 'I\'m Good', 'Blue (Da Ba Dee)', 'Eiffel 65'] }],
   ['catalogue-senorita', 'Señorita', { titleJa: 'セニョリータ', artist: 'Shawn Mendes & Camila Cabello', aliases: ['Senorita'] }],
@@ -546,6 +558,8 @@ group('Classics', ['Classics'], 'lyre', [
   ['catalogue-carol-of-the-bells', 'Carol of the Bells', { titleJa: 'キャロル・オブ・ザ・ベルズ', artist: 'Mykola Leontovych', version: 'Wilhousky arrangement', aliases: ['Leontovych', 'Peter Wilhousky', 'Shchedryk', 'Christmas carol'], icon: 'star' }],
   ['catalogue-sugar-plum-fairy', 'Dance of the Sugar Plum Fairy', { titleJa: '金平糖の精の踊り', artist: 'Pyotr Ilyich Tchaikovsky', version: 'The Nutcracker, Op. 71', aliases: ['Tchaikovsky', 'Sugar Plum Fairy', 'Nutcracker', 'Danse de la Fée Dragée', 'Dance of the Candy Fairy', 'Christmas'], icon: 'star' }],
   ['catalogue-nanny-nanny-boo-boo', 'Nanny Nanny Boo Boo', { titleJa: 'ナニー・ナニー・ブー・ブー', artist: 'Traditional', aliases: ['playground chant', 'teasing chant', 'children’s song'] }],
+  ['catalogue-toreador-song-refrain', 'Toreador Song', { titleJa: '闘牛士の歌', version: 'Carmen', artist: 'Georges Bizet', aliases: ['Votre toast, je peux vous le rendre', 'Toreador March', 'Escamillo', 'Five Nights at Freddy’s', 'FNAF'] }],
+  ['catalogue-hot-cross-buns', 'Hot Cross Buns', { titleJa: 'ホット・クロス・バンズ', artist: 'Traditional', aliases: ['One a Penny, Two a Penny', 'Nursery rhyme'] }],
 ]);
 
 /** Notes of the arrangement a lesson opens with: bends on, ornaments kept. */
